@@ -1,0 +1,17 @@
+class Player:
+    def __init__(self, name, hp, mana, level):
+        self.name = name
+        self.hp = hp
+        self.mana = mana
+        self.level = level
+
+p1 = Player("Warrior", 100, 0, 8)
+p2 = Player("Cleric", 60, 50, 8)
+
+# turn
+p1.hp = 70
+p2.mana = 20
+
+#p1 and p2 will get updated to this
+#p1 name: Warrior, hp: 70, mana: 0, level: 8
+#p2 name: Cleric, hp: 60, mana 20, level: 8
